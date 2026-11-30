@@ -34,7 +34,7 @@ Este documento registra decisões confirmadas por Anderson e separa claramente p
 - A ferramenta deve permitir montar thumbnails combinando elementos como imagem de fundo, texto e imagens posicionadas na composição geral.
 - O usuário deve carregar as fotos necessárias para cada etapa do processo de composição.
 - O texto deve poder ser adicionado por meio de uma caixa de edição.
-- O posicionamento dos elementos será ajustado por caixas deslizantes (sliders) com valores de 0 a 100. Para um controle horizontal, valores próximos de 0 posicionam o elemento mais à esquerda e 100 mais à direita; os extremos seguem o sentido definido para cada controle.
+- O posicionamento dos elementos será ajustado por caixas deslizantes (sliders) com valores de 0 a 100. Para um controle horizontal, valores próximos de 0 posicionam o elemento mais à esquerda e 100 mais à direita; para um controle vertical, valores próximos de 0 posicionam mais acima e 100 mais abaixo. Os extremos seguem o sentido definido para cada controle.
 - Os detalhes de cada etapa e outras opções de composição ainda não foram especificados.
 
 ## Tecnologias e arquitetura
@@ -72,3 +72,7 @@ A acessibilidade para leitores de tela é um objetivo confirmado. Os critérios 
 ### Atualização — 2026-11-30
 
 - Anderson definiu o posicionamento por sliders de 0 a 100, com valores baixos e altos correspondendo às extremidades da direção especificada (por exemplo, esquerda/direita).
+
+### Atualização — 2026-11-30
+
+- Anderson confirmou o mesmo comportamento de 0 a 100 para o eixo vertical: 0 corresponde a cima e 100 a baixo.
