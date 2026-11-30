@@ -32,3 +32,8 @@ Nenhuma implementação do produto foi iniciada. Tecnologia, escopo da primeira 
 ## 2026-11-30 — Suporte bilíngue
 
 Anderson definiu que a ferramenta deve oferecer português do Brasil (pt-BR) e inglês, começando pela tela de seleção de idioma. Não há idioma inicial ou padrão; o usuário escolhe antes de entrar na ferramenta. Detalhes de implementação da localização ainda não foram definidos.
+
+
+## 2026-11-30 — Escopo funcional inicial
+
+Anderson definiu que a ferramenta permitirá montar thumbnails combinando elementos como fundo, texto e imagens posicionadas na composição geral. O usuário carregará as fotos necessárias para cada etapa, e poderá inserir texto por meio de uma caixa de edição. Os detalhes de cada etapa e dos controles ainda não foram definidos.
