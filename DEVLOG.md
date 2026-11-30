@@ -37,3 +37,8 @@ Anderson definiu que a ferramenta deve oferecer português do Brasil (pt-BR) e i
 ## 2026-11-30 — Escopo funcional inicial
 
 Anderson definiu que a ferramenta permitirá montar thumbnails combinando elementos como fundo, texto e imagens posicionadas na composição geral. O usuário carregará as fotos necessárias para cada etapa, e poderá inserir texto por meio de uma caixa de edição. Os detalhes de cada etapa e dos controles ainda não foram definidos.
+
+
+## 2026-11-30 — Controles de posicionamento
+
+Anderson definiu que o posicionamento dos elementos será ajustável por caixas deslizantes (sliders) de 0 a 100. Para um controle esquerda/direita, valores próximos de 0 colocam o elemento mais à esquerda; 100 o coloca mais à direita, permitindo ajustes finos ao longo do intervalo. Outros ajustes, como tamanho ou rotação, não foram definidos nesta decisão.
