@@ -40,6 +40,19 @@ Este documento registra decisões confirmadas por Anderson e separa claramente p
 - O posicionamento dos elementos será ajustado por caixas deslizantes (sliders) com valores de 0 a 100. Para um controle horizontal, valores próximos de 0 posicionam o elemento mais à esquerda e 100 mais à direita; para um controle vertical, valores próximos de 0 posicionam mais acima e 100 mais abaixo. Os extremos seguem o sentido definido para cada controle.
 - Os detalhes de cada etapa e outras opções de composição ainda não foram especificados.
 
+## Organização dos elementos da composição — decisão confirmada
+
+- O fluxo será organizado em ações para adicionar elementos, selecionar um elemento existente e editar o elemento selecionado.
+- A ação de adicionar permitirá escolher a categoria do elemento, incluindo imagem principal, elemento secundário, texto ou forma.
+- Cada elemento adicionado será tratado separadamente para permitir sua seleção e edição sem alterar os demais.
+- Os controles apresentados dependem do tipo de elemento selecionado; por exemplo, rotação se aplica à imagem que está sendo editada.
+- A seleção **Fundo** continua sendo um alvo próprio: alterações e adições feitas enquanto ela estiver selecionada compõem o fundo.
+- Os itens específicos disponíveis em cada categoria e os controles de acabamento ainda não foram definidos.
+
+## Proposta em aberto
+
+- Molduras poderão ser oferecidas como templates pré-prontos que se ajustam à thumbnail criada. Essa possibilidade ainda não foi confirmada como requisito final.
+
 ## Tecnologias e arquitetura
 
 ### Estado das decisões
@@ -88,3 +101,8 @@ A acessibilidade para leitores de tela é um objetivo confirmado. Os critérios 
 ### Atualização — 2026-11-30
 
 - Anderson definiu controles de rotação para a direita e para a esquerda, com botões de incremento amplo de 45° e botões de ajuste fino de 5°.
+
+### Atualização — 2026-11-30
+
+- Anderson aprovou a organização do fluxo em adicionar, selecionar e editar elementos, com categorias como imagem principal, elemento secundário, texto e forma, e edição independente por elemento.
+- Molduras pré-prontas que se ajustam à thumbnail foram levantadas como possibilidade, ainda pendente de confirmação.
