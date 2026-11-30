@@ -42,3 +42,8 @@ Anderson definiu que a ferramenta permitirá montar thumbnails combinando elemen
 ## 2026-11-30 — Controles de posicionamento
 
 Anderson definiu que o posicionamento dos elementos será ajustável por caixas deslizantes (sliders) de 0 a 100. Para um controle esquerda/direita, valores próximos de 0 colocam o elemento mais à esquerda; 100 o coloca mais à direita, permitindo ajustes finos ao longo do intervalo. Outros ajustes, como tamanho ou rotação, não foram definidos nesta decisão.
+
+
+## 2026-11-30 — Posicionamento vertical
+
+Anderson confirmou que o slider vertical segue a mesma escala: valores próximos de 0 posicionam o elemento mais para cima, e 100 mais para baixo.
