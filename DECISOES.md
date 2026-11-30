@@ -29,6 +29,13 @@ Este documento registra decisões confirmadas por Anderson e separa claramente p
 - O harness e a documentação interna devem ser excluídos dos artefatos de teste e distribuição oficial.
 - Os procedimentos, nomes, critérios de atualização e validação de cada release ainda precisam de definição e aprovação.
 
+## Escopo funcional confirmado
+
+- A ferramenta deve permitir montar thumbnails combinando elementos como imagem de fundo, texto e imagens posicionadas na composição geral.
+- O usuário deve carregar as fotos necessárias para cada etapa do processo de composição.
+- O texto deve poder ser adicionado por meio de uma caixa de edição.
+- Os detalhes de cada etapa, controles de posicionamento e opções de composição ainda não foram especificados.
+
 ## Tecnologias e arquitetura
 
 ### Estado das decisões
@@ -56,3 +63,7 @@ A acessibilidade para leitores de tela é um objetivo confirmado. Os critérios 
 ### Atualização — 2026-11-30
 
 - Anderson definiu o suporte bilíngue em português do Brasil (pt-BR) e inglês, com a seleção de idioma como primeira tela da ferramenta e sem idioma inicial/padrão.
+
+### Atualização — 2026-11-30
+
+- Anderson definiu o escopo inicial de composição: combinar fundo, imagens e texto; carregar as fotos necessárias em cada etapa; e inserir texto por uma caixa de edição.
