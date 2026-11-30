@@ -4,6 +4,11 @@ Este documento registra decisões confirmadas por Anderson e separa claramente p
 
 ## Decisões confirmadas
 
+### Idiomas
+
+- A ferramenta deve ser bilíngue: português do Brasil (pt-BR) e inglês.
+- Detalhes de implementação da localização, idioma inicial/padrão e estratégia para ampliar ou revisar traduções ainda não foram definidos.
+
 ### Produto
 
 - Criar uma ferramenta inclusiva de edição e composição de thumbnails, com suporte a leitores de tela.
@@ -46,3 +51,7 @@ A acessibilidade para leitores de tela é um objetivo confirmado. Os critérios 
 ## Histórico
 
 - 2026-11-30: registradas as decisões e pendências iniciais durante a preparação do projeto.
+
+### Atualização — 2026-11-30
+
+- Anderson definiu o suporte bilíngue em português do Brasil (pt-BR) e inglês.
