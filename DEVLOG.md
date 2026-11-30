@@ -27,3 +27,8 @@ A acessibilidade para leitores de tela é um objetivo do projeto. Os detalhes da
 ### Estado atual
 
 Nenhuma implementação do produto foi iniciada. Tecnologia, escopo da primeira versão, critérios completos de acessibilidade, fluxo do harness e processo de releases continuam pendentes. Nenhum passo adicional deve ser tomado sem concordância explícita de Anderson.
+
+
+## 2026-11-30 — Suporte bilíngue
+
+Anderson definiu que a ferramenta deve oferecer português do Brasil (pt-BR) e inglês. Detalhes de implementação da localização e escolha de idioma inicial ainda não foram definidos.
