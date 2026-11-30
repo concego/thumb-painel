@@ -7,7 +7,8 @@ Este documento registra decisões confirmadas por Anderson e separa claramente p
 ### Idiomas
 
 - A ferramenta deve ser bilíngue: português do Brasil (pt-BR) e inglês.
-- Detalhes de implementação da localização, idioma inicial/padrão e estratégia para ampliar ou revisar traduções ainda não foram definidos.
+- A primeira tela da ferramenta será a seleção de idioma. Não haverá idioma inicial ou padrão; o usuário escolherá português do Brasil ou inglês antes de entrar na ferramenta.
+- Detalhes de implementação da localização e estratégia para ampliar ou revisar traduções ainda não foram definidos.
 
 ### Produto
 
@@ -54,4 +55,4 @@ A acessibilidade para leitores de tela é um objetivo confirmado. Os critérios 
 
 ### Atualização — 2026-11-30
 
-- Anderson definiu o suporte bilíngue em português do Brasil (pt-BR) e inglês.
+- Anderson definiu o suporte bilíngue em português do Brasil (pt-BR) e inglês, com a seleção de idioma como primeira tela da ferramenta e sem idioma inicial/padrão.
