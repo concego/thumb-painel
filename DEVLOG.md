@@ -52,3 +52,8 @@ Anderson confirmou que o slider vertical segue a mesma escala: valores próximos
 ## 2026-11-30 — Seleção do alvo de edição e rotação
 
 Anderson definiu que haverá botões de seleção dos elementos/áreas a editar. A seleção determina o alvo das alterações seguintes: enquanto **Fundo** estiver selecionado, tudo que for alterado ou adicionado, incluindo imagens carregadas e texto escrito, altera o fundo. Também foi aprovada a inclusão de botões específicos para rotacionar a imagem em edição; ângulos e incrementos ainda não foram especificados.
+
+
+## 2026-11-30 — Incrementos de rotação
+
+Anderson definiu botões para rotacionar a imagem à direita e à esquerda em incrementos amplos de 45°, além de botões para refinamento em incrementos de 5°.
