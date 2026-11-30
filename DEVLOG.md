@@ -31,4 +31,4 @@ Nenhuma implementação do produto foi iniciada. Tecnologia, escopo da primeira 
 
 ## 2026-11-30 — Suporte bilíngue
 
-Anderson definiu que a ferramenta deve oferecer português do Brasil (pt-BR) e inglês. Detalhes de implementação da localização e escolha de idioma inicial ainda não foram definidos.
+Anderson definiu que a ferramenta deve oferecer português do Brasil (pt-BR) e inglês, começando pela tela de seleção de idioma. Não há idioma inicial ou padrão; o usuário escolhe antes de entrar na ferramenta. Detalhes de implementação da localização ainda não foram definidos.
