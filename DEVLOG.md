@@ -57,3 +57,10 @@ Anderson definiu que haverá botões de seleção dos elementos/áreas a editar.
 ## 2026-11-30 — Incrementos de rotação
 
 Anderson definiu botões para rotacionar a imagem à direita e à esquerda em incrementos amplos de 45°, além de botões para refinamento em incrementos de 5°.
+
+
+## 2026-11-30 — Organização dos elementos e molduras
+
+Anderson aprovou organizar a interface por ações de adicionar, selecionar e editar elementos. A adição permite categorias como imagem principal, elemento secundário, texto e forma; cada elemento pode ser selecionado e editado independentemente, com controles adequados ao tipo. O alvo **Fundo** permanece separado e recebe as alterações feitas enquanto estiver selecionado.
+
+Foi levantada como possibilidade a oferta de molduras pré-prontas em templates que se ajustem à thumbnail. Como foi apresentada como hipótese, permanece pendente de confirmação.
