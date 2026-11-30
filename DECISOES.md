@@ -34,6 +34,9 @@ Este documento registra decisões confirmadas por Anderson e separa claramente p
 - A ferramenta deve permitir montar thumbnails combinando elementos como imagem de fundo, texto e imagens posicionadas na composição geral.
 - O usuário deve carregar as fotos necessárias para cada etapa do processo de composição.
 - O texto deve poder ser adicionado por meio de uma caixa de edição.
+- Deve haver botões específicos para selecionar o elemento ou a área que será editada. A seleção determina o alvo das alterações seguintes.
+- Quando **Fundo** estiver selecionado, tudo que for alterado ou adicionado — incluindo imagens carregadas e texto escrito — altera o fundo.
+- Deve haver botões para rotacionar a imagem que está sendo editada. Ângulos, incrementos e demais detalhes do controle de rotação ainda não foram definidos.
 - O posicionamento dos elementos será ajustado por caixas deslizantes (sliders) com valores de 0 a 100. Para um controle horizontal, valores próximos de 0 posicionam o elemento mais à esquerda e 100 mais à direita; para um controle vertical, valores próximos de 0 posicionam mais acima e 100 mais abaixo. Os extremos seguem o sentido definido para cada controle.
 - Os detalhes de cada etapa e outras opções de composição ainda não foram especificados.
 
@@ -76,3 +79,8 @@ A acessibilidade para leitores de tela é um objetivo confirmado. Os critérios 
 ### Atualização — 2026-11-30
 
 - Anderson confirmou o mesmo comportamento de 0 a 100 para o eixo vertical: 0 corresponde a cima e 100 a baixo.
+
+### Atualização — 2026-11-30
+
+- Anderson definiu que a seleção do elemento/área de edição controla o alvo das alterações. Com **Fundo** selecionado, imagens carregadas e texto adicionado ou alterado passam a compor o fundo.
+- Confirmada a proposta de botões para selecionar elementos e de botões específicos para rotacionar a imagem em edição; os detalhes do comportamento de rotação ainda não foram definidos.
