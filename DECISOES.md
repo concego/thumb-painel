@@ -1,0 +1,48 @@
+# Decisões de desenvolvimento — Thumb Painel
+
+Este documento registra decisões confirmadas por Anderson e separa claramente propostas de escolhas aprovadas. Uma tecnologia só passa a ser decisão quando Anderson a aprovar explicitamente.
+
+## Decisões confirmadas
+
+### Produto
+
+- Criar uma ferramenta inclusiva de edição e composição de thumbnails, com suporte a leitores de tela.
+- O escopo inicial descrito é compor imagens, adicionar texto e imagem de fundo e definir o posicionamento dos elementos no resultado final.
+- O foco é edição/composição, não geração de imagens.
+
+### Processo de trabalho
+
+- Anderson precisa concordar explicitamente antes de qualquer ação ou mudança de foco no projeto.
+- O README serve para apresentar o projeto ao público e não deve conter instruções internas do harness.
+- O harness, o devlog e o log de erros podem ser públicos e versionados no repositório, mas não fazem parte do produto final distribuído.
+
+### Releases
+
+- O projeto terá três releases com propósitos distintos: backup de segurança, condução de testes e distribuição oficial.
+- A release de backup deve conter todo o material do repositório, incluindo harness e documentação de desenvolvimento.
+- O harness e a documentação interna devem ser excluídos dos artefatos de teste e distribuição oficial.
+- Os procedimentos, nomes, critérios de atualização e validação de cada release ainda precisam de definição e aprovação.
+
+## Tecnologias e arquitetura
+
+### Estado das decisões
+
+- **PWA:** foi discutido e considerado viável para o tipo de edição planejado. Ainda não há confirmação explícita de que será a plataforma escolhida para implementação.
+- **Stack de implementação:** não definida nem aprovada.
+- **Biblioteca/framework de interface:** não definido.
+- **Tecnologia de composição e renderização:** não definida.
+- **Formato de projeto, persistência e salvamento:** não definidos.
+- **Exportação final:** formatos e abordagem não definidos.
+- **Funcionamento offline:** ainda não decidido.
+- **Hospedagem e publicação:** ainda não decididas.
+- **Ferramentas de testes e integração contínua:** ainda não definidas.
+
+Nenhuma tecnologia deve ser tratada como escolhida com base em sugestões anteriores ou por inferência. Antes de iniciar a implementação, apresentar as opções relevantes, seus impactos para acessibilidade e manutenção, e obter a aprovação de Anderson.
+
+## Acessibilidade — decisões ainda a especificar
+
+A acessibilidade para leitores de tela é um objetivo confirmado. Os critérios concretos de navegação, edição por teclado, anúncios, alternativas a ações visuais e validação com NVDA/TalkBack ainda precisam ser discutidos e aprovados. Sugestões levantadas anteriormente são propostas, não requisitos já aprovados.
+
+## Histórico
+
+- 2026-11-30: registradas as decisões e pendências iniciais durante a preparação do projeto.
